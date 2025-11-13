@@ -1,8 +1,16 @@
 inventory = {
     "apples": 50,
-    "bananas": 30
+    "bananas": 30,
+    "oranges": 20,
+    "grapes": 15
 }
 
-# BUG: accidentally removed oranges and grapes
 def display_inventory():
-    print("Inventory data corrupted!")  # Wrong implementation
+    for item, qty in inventory.items():
+        print(f"{item}: {qty}")
+
+def add_item(item, qty):
+    inventory[item] = qty
+    print(f"Added {item}: {qty}")
+
+display_inventory()
